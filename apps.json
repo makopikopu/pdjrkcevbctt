@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 7,
-  "version": "0.7",
-  "note": "アプリの中から更新できるようになりました",
+  "code": 8,
+  "version": "0.8",
+  "note": "アプリの中からの更新を直しました。取って来る間スリープせず、切れても続きから取ります。",
   "size": 12988461,
-  "sha256": "281d873cb49ce8492ecf10f64c67a4b5492b175a18b96d5ce177511627efdbc2",
+  "sha256": "15429c82c5c23af2607074e8921b57fcaf331ef1b3f355a1af4fea2e3af891ac",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-7/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-8/part0"
   ]
  },
  "jp.player2d": {
