@@ -20,15 +20,15 @@
   ]
  },
  "jp.player2d": {
-  "code": 9,
-  "version": "0.9",
-  "note": "アプリの中からの更新を直しました。取って来る間スリープせず、切れても続きから取ります。",
-  "size": 105262631,
-  "sha256": "461d1a708a718fcfc7d1fb18ece68f0e431e89ce56025a87a60f744908b5dd29",
+  "code": 10,
+  "version": "0.10",
+  "note": "「フォルダ」を、スマホ・SDカードから1段ずつ進む形にしました。下の動画・写真をまとめて見たり、見ているものの入ったフォルダへ移ったりできます。テキストも読めます",
+  "size": 105271247,
+  "sha256": "da47ee42d4088930c97480b716323ff8a6ce167c80334157fe4579f67903753b",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-9/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-9/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-9/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-10/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-10/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-10/part2"
   ]
  },
  "jp.vrbrowser": {
