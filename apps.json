@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 36,
-  "version": "1.35",
-  "note": "次のページへ行かずに寄り道するのを直しました。注意書きがあるだけの普通のページを、年齢確認と間違えて止まるのも直しました。",
-  "size": 177719,
-  "sha256": "199e63c2d160674748ec11b482577d15a246764c2d7360b39c9f0a9168837c77",
+  "code": 37,
+  "version": "1.36",
+  "note": "集めた一覧を一時保存して、あとで開き直せるようになりました。",
+  "size": 180031,
+  "sha256": "d569faaea74e9f0c3f894599964998630f57826716a420456d7e4c778cc5432f",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-36/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-37/part0"
   ]
  },
  "jp.pontab": {
