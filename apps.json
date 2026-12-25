@@ -32,15 +32,15 @@
   ]
  },
  "jp.vrbrowser": {
-  "code": 36,
-  "version": "0.36",
-  "note": "アプリの中からの更新を直しました。取って来る間スリープせず、切れても続きから取ります。",
-  "size": 109976014,
-  "sha256": "ed554a379ebbaa76f67034fc5ebd151b441d5e46a914610d8661de8491fe19f0",
+  "code": 37,
+  "version": "0.37",
+  "note": "お気に入りにフォルダを作れます。同じスマホのポンタブと VRブラウザで、お気に入りがそろいます（両方を新しくしてください）。",
+  "size": 109992506,
+  "sha256": "5502331749a443d650f93d1f9834ab6b3c3e41df8bbc0215fb2297f4ed2e0120",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-36/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-36/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-36/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-37/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-37/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-37/part2"
   ]
  }
 }
