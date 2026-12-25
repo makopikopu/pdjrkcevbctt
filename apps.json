@@ -32,15 +32,15 @@
   ]
  },
  "jp.vrbrowser": {
-  "code": 37,
-  "version": "0.37",
-  "note": "お気に入りにフォルダを作れます。同じスマホのポンタブと VRブラウザで、お気に入りがそろいます（両方を新しくしてください）。",
+  "code": 38,
+  "version": "0.38",
+  "note": "つないだときにお気に入りが消えることがあったのを直しました。消えた分は「前のお気に入りを戻す」で戻せます。",
   "size": 109992506,
-  "sha256": "5502331749a443d650f93d1f9834ab6b3c3e41df8bbc0215fb2297f4ed2e0120",
+  "sha256": "ea04137ac5ba17c6f3099af49ffc8c6d7851b36117fdd91c3a20782c58ef87db",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-37/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-37/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-37/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-38/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-38/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-38/part2"
   ]
  }
 }
