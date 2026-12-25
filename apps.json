@@ -1,0 +1,12 @@
+{
+ "com.imgdl.app": {
+  "code": 32,
+  "version": "1.31",
+  "note": "アプリの中から更新できるようになりました",
+  "size": 159931,
+  "sha256": "229c818baaaba05e89be26d313c24e02e0abe4a3975b1b9316d5890280bf4a92",
+  "urls": [
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-32/part0"
+  ]
+ }
+}
