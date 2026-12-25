@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 10,
-  "version": "0.10",
-  "note": "お気に入りを、LocalSend などで別のスマホへ送れます。「★ お気に入り」のいちばん下にあります。",
+  "code": 11,
+  "version": "0.11",
+  "note": "つないだときにお気に入りが消えることがあったのを直しました。消えた分は「前のお気に入りを戻す」で戻せます。",
   "size": 13021589,
-  "sha256": "07a94c1536e0c32413022c24fda1eaafac921a352dbb10618dd99ae44d58a4b7",
+  "sha256": "3c687a84b48ae6fac9b2ed8a8f17e58976abb9deba8918fb383d4c6cebadc632",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-10/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-11/part0"
   ]
  },
  "jp.player2d": {
