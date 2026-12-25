@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 34,
-  "version": "1.33",
-  "note": "ページ送りが1ページ目で止まるのを直しました。上限で止まったら、続きから見られます。",
-  "size": 165583,
-  "sha256": "68fa3eac4d8b6e9d36adeb2d43bdd9bb7129bb7c393c505f9fa098883a223175",
+  "code": 35,
+  "version": "1.34",
+  "note": "年齢確認で止まったら知らせて、済んだら続きから回ります。一度自分で押したサイトは、次からアプリが同じボタンを押します。",
+  "size": 175127,
+  "sha256": "9df078dffd7a227b3e77a530665c83d01d979e26767fc54a3948b939ee77f1e5",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-34/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-35/part0"
   ]
  },
  "jp.pontab": {
