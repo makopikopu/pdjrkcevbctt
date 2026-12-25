@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 32,
-  "version": "1.31",
-  "note": "アプリの中から更新できるようになりました",
-  "size": 159931,
-  "sha256": "229c818baaaba05e89be26d313c24e02e0abe4a3975b1b9316d5890280bf4a92",
+  "code": 33,
+  "version": "1.32",
+  "note": "アプリの中からの更新を直しました。取って来る間スリープせず、切れても続きから取ります。",
+  "size": 164739,
+  "sha256": "9b571e82b886ffae523ca076720931aeefd1133f50181884fab44ac687af6cf1",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-32/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-33/part0"
   ]
  },
  "jp.pontab": {
