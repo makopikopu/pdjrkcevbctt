@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 8,
-  "version": "0.8",
-  "note": "アプリの中からの更新を直しました。取って来る間スリープせず、切れても続きから取ります。",
-  "size": 12988461,
-  "sha256": "15429c82c5c23af2607074e8921b57fcaf331ef1b3f355a1af4fea2e3af891ac",
+  "code": 9,
+  "version": "0.9",
+  "note": "お気に入りにフォルダを作れます。同じスマホのポンタブと VRブラウザで、お気に入りがそろいます（両方を新しくしてください）。",
+  "size": 13005133,
+  "sha256": "d9132e73e1a11c49007dc4ea4a777953bbe7639a4cdd61c9f96e5b9763a0dbab",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-8/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-9/part0"
   ]
  },
  "jp.player2d": {
