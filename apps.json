@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 9,
-  "version": "0.9",
-  "note": "お気に入りにフォルダを作れます。同じスマホのポンタブと VRブラウザで、お気に入りがそろいます（両方を新しくしてください）。",
-  "size": 13005133,
-  "sha256": "d9132e73e1a11c49007dc4ea4a777953bbe7639a4cdd61c9f96e5b9763a0dbab",
+  "code": 10,
+  "version": "0.10",
+  "note": "お気に入りを、LocalSend などで別のスマホへ送れます。「★ お気に入り」のいちばん下にあります。",
+  "size": 13021589,
+  "sha256": "07a94c1536e0c32413022c24fda1eaafac921a352dbb10618dd99ae44d58a4b7",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-9/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-10/part0"
   ]
  },
  "jp.player2d": {
