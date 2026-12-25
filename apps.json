@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 33,
-  "version": "1.32",
-  "note": "アプリの中からの更新を直しました。取って来る間スリープせず、切れても続きから取ります。",
-  "size": 164739,
-  "sha256": "9b571e82b886ffae523ca076720931aeefd1133f50181884fab44ac687af6cf1",
+  "code": 34,
+  "version": "1.33",
+  "note": "ページ送りが1ページ目で止まるのを直しました。上限で止まったら、続きから見られます。",
+  "size": 165583,
+  "sha256": "68fa3eac4d8b6e9d36adeb2d43bdd9bb7129bb7c393c505f9fa098883a223175",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-33/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-34/part0"
   ]
  },
  "jp.pontab": {
