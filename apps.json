@@ -18,5 +18,17 @@
   "urls": [
    "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-7/part0"
   ]
+ },
+ "jp.player2d": {
+  "code": 7,
+  "version": "0.7",
+  "note": "アプリの中から更新できるようになりました",
+  "size": 97752876,
+  "sha256": "bf0c490c89b76ef210f80121669e18efa7616ab0d2169dc88d881927c603ab9d",
+  "urls": [
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-7/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-7/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-7/part2"
+  ]
  }
 }
