@@ -20,15 +20,15 @@
   ]
  },
  "jp.player2d": {
-  "code": 7,
-  "version": "0.7",
-  "note": "アプリの中から更新できるようになりました",
-  "size": 97752876,
-  "sha256": "bf0c490c89b76ef210f80121669e18efa7616ab0d2169dc88d881927c603ab9d",
+  "code": 8,
+  "version": "0.8",
+  "note": "漫画のタブから開いた漫画を、「次」「前」と声でめくれます（下の「声」を押す）。漫画を開いている間は、スリープしません。",
+  "size": 105366407,
+  "sha256": "cf7e0b5b22d8adcd456dd0d2a6c598961519dc9bfed1d0abd8848b9f5a0221ea",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-7/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-7/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-7/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-8/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-8/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-8/part2"
   ]
  },
  "jp.vrbrowser": {
