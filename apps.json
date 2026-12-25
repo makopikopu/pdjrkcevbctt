@@ -30,5 +30,17 @@
    "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-7/part1",
    "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-7/part2"
   ]
+ },
+ "jp.vrbrowser": {
+  "code": 35,
+  "version": "0.35",
+  "note": "アプリの中から更新できるようになりました",
+  "size": 110121478,
+  "sha256": "3c35eb546f3a7369cbccaf2de6b623a22cc54fabb6420f8446026364e6936a54",
+  "urls": [
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-35/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-35/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-35/part2"
+  ]
  }
 }
