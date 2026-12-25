@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 42,
-  "version": "1.41",
-  "note": "続きから集められるようになりました（保存した一覧を開いたあとも）。Bluesky の検索、予想データ量、一時保存が消えにくくなる直しも入っています。",
-  "size": 191119,
-  "sha256": "2e329c901eb33f867d538ad2f44dd200203bcfb20d5b4c2ef1ad457bbc3ac71e",
+  "code": 43,
+  "version": "1.42",
+  "note": "一覧をボタン1つで空にできます。保存済みや選んだ分だけ消すこともできます。ブックマークを外したときに、元に戻せるようになりました。",
+  "size": 192651,
+  "sha256": "d91ffa1ad7798b1189b327091b0d49d30dfe5a08192085accddfd15664120f8f",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-42/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-43/part0"
   ]
  },
  "jp.pontab": {
