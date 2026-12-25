@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 37,
-  "version": "1.36",
-  "note": "集めた一覧を一時保存して、あとで開き直せるようになりました。",
-  "size": 180031,
-  "sha256": "d569faaea74e9f0c3f894599964998630f57826716a420456d7e4c778cc5432f",
+  "code": 42,
+  "version": "1.41",
+  "note": "続きから集められるようになりました（保存した一覧を開いたあとも）。Bluesky の検索、予想データ量、一時保存が消えにくくなる直しも入っています。",
+  "size": 191119,
+  "sha256": "2e329c901eb33f867d538ad2f44dd200203bcfb20d5b4c2ef1ad457bbc3ac71e",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-37/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-42/part0"
   ]
  },
  "jp.pontab": {
