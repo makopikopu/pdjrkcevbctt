@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 49,
-  "version": "1.48",
-  "note": "最後のページの見つけ方を直しました。見たくないジャンルを除けます。一時保存を消すボタンと、ほかのブラウザから戻る通知も付きました。",
-  "size": 222928,
-  "sha256": "f4cefdda057902da2f7e379c54951b1f016ed0cbab0a724fb3430e20d7ea9785",
+  "code": 50,
+  "version": "1.49",
+  "note": "「最後のページから」で、コメントの数をページ番号と間違えることがあったのを直しました。",
+  "size": 223672,
+  "sha256": "bb2bc8a3c3f2010812c6a3ac6fcb817df366fff7c97b48dd63bf5856dcb42769",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-49/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-50/part0"
   ]
  },
  "jp.pontab": {
