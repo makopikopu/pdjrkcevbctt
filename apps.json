@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 12,
-  "version": "0.12",
-  "note": "動画などの保存先を、SDカードなど好きなフォルダに変えられるようにしました（設定の「保存先」）",
+  "code": 13,
+  "version": "0.13",
+  "note": "画像ダウンローダー（imgdl）から開いたページに「← imgdl に戻る」が出ます（imgdl 1.48 から）。",
   "size": 13021589,
-  "sha256": "59a92592b8f642e71940a52174f2e8651a0006123485bf5d57274f068a4b3d20",
+  "sha256": "5af6d786cd38eb4b29a3510fcd863fae973bff55bd26555aad7ea2f77b4c0758",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-12/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-13/part0"
   ]
  },
  "jp.player2d": {
