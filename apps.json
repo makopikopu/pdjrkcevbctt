@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 45,
-  "version": "1.44",
-  "note": "保存先のフォルダを選べるようにした（SDカードも可）。「保存の設定」→「保存先を変える」",
-  "size": 208056,
-  "sha256": "012237da1ce26adaec46892d1be346ae26a8df74835a82788fbab17b447dadde",
+  "code": 47,
+  "version": "1.46",
+  "note": "最後のページを探して、そこからさかのぼって集められます。投稿者がわからないサイトでは、名前を選ぶだけで見分け方を覚えます。古い形の掲示板も、投稿者ごとに分かれます。",
+  "size": 217384,
+  "sha256": "2a61a3f7385f85886771130b597a0e5fe1bdb6658788931707c6d1de226e72aa",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-45/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-47/part0"
   ]
  },
  "jp.pontab": {
