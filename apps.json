@@ -32,15 +32,15 @@
   ]
  },
  "jp.vrbrowser": {
-  "code": 39,
-  "version": "0.39",
-  "note": "サイトの文字を入れる欄を押すと、文字盤が自動で出るようにしました。「決定」で、欄に入れてそのまま送ります",
-  "size": 109993790,
-  "sha256": "1b8bf6166405314221b1e42905d2391762a2952acfa5a67d8f5a30b97124a8e7",
+  "code": 40,
+  "version": "0.40",
+  "note": "サイトの動画を、立体や180度で見られるようにしました。動画を再生してから、メニューの「立体・360°」を押します",
+  "size": 109995390,
+  "sha256": "49da422a1311352ca742f20f9b716be4106590062199e8d91b564ecc4e57d99e",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-39/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-39/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-39/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-40/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-40/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-40/part2"
   ]
  }
 }
