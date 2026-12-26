@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 11,
-  "version": "0.11",
-  "note": "つないだときにお気に入りが消えることがあったのを直しました。消えた分は「前のお気に入りを戻す」で戻せます。",
+  "code": 12,
+  "version": "0.12",
+  "note": "動画などの保存先を、SDカードなど好きなフォルダに変えられるようにしました（設定の「保存先」）",
   "size": 13021589,
-  "sha256": "3c687a84b48ae6fac9b2ed8a8f17e58976abb9deba8918fb383d4c6cebadc632",
+  "sha256": "59a92592b8f642e71940a52174f2e8651a0006123485bf5d57274f068a4b3d20",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-11/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-12/part0"
   ]
  },
  "jp.player2d": {
