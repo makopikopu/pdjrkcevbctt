@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 47,
-  "version": "1.46",
-  "note": "最後のページを探して、そこからさかのぼって集められます。投稿者がわからないサイトでは、名前を選ぶだけで見分け方を覚えます。古い形の掲示板も、投稿者ごとに分かれます。",
-  "size": 217384,
-  "sha256": "2a61a3f7385f85886771130b597a0e5fe1bdb6658788931707c6d1de226e72aa",
+  "code": 48,
+  "version": "1.47",
+  "note": "サイトを開くブラウザを選べるようになりました（「保存の設定」）。「開く」の長押しで、その時だけ変えることもできます。",
+  "size": 219428,
+  "sha256": "4589d973ed3a3017dbf6889c09ca04fc34683e0c1e61386ef4e8a1e628621533",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-47/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-48/part0"
   ]
  },
  "jp.pontab": {
