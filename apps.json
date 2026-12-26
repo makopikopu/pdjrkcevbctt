@@ -32,15 +32,15 @@
   ]
  },
  "jp.vrbrowser": {
-  "code": 38,
-  "version": "0.38",
-  "note": "つないだときにお気に入りが消えることがあったのを直しました。消えた分は「前のお気に入りを戻す」で戻せます。",
-  "size": 109992506,
-  "sha256": "ea04137ac5ba17c6f3099af49ffc8c6d7851b36117fdd91c3a20782c58ef87db",
+  "code": 39,
+  "version": "0.39",
+  "note": "サイトの文字を入れる欄を押すと、文字盤が自動で出るようにしました。「決定」で、欄に入れてそのまま送ります",
+  "size": 109993790,
+  "sha256": "1b8bf6166405314221b1e42905d2391762a2952acfa5a67d8f5a30b97124a8e7",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-38/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-38/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-38/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-39/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-39/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-39/part2"
   ]
  }
 }
