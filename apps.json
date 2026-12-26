@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 13,
-  "version": "0.13",
-  "note": "画像ダウンローダー（imgdl）から開いたページに「← imgdl に戻る」が出ます（imgdl 1.48 から）。",
+  "code": 15,
+  "version": "0.15",
+  "note": "「imgdl に戻る」を、アドレスバーの右の小さいボタンにしました。読み直し（↻）はアドレスの枠の中へ。止めた広告の数は出しません（広告よけの切り替えはメニューから）",
   "size": 13021589,
-  "sha256": "5af6d786cd38eb4b29a3510fcd863fae973bff55bd26555aad7ea2f77b4c0758",
+  "sha256": "2e4ff3bdbf7adad0785032198cc289d7547457ac78c93b90a4019af85e720bcf",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-13/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-15/part0"
   ]
  },
  "jp.player2d": {
