@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 43,
-  "version": "1.42",
-  "note": "一覧をボタン1つで空にできます。保存済みや選んだ分だけ消すこともできます。ブックマークを外したときに、元に戻せるようになりました。",
-  "size": 192651,
-  "sha256": "d91ffa1ad7798b1189b327091b0d49d30dfe5a08192085accddfd15664120f8f",
+  "code": 45,
+  "version": "1.44",
+  "note": "保存先のフォルダを選べるようにした（SDカードも可）。「保存の設定」→「保存先を変える」",
+  "size": 208056,
+  "sha256": "012237da1ce26adaec46892d1be346ae26a8df74835a82788fbab17b447dadde",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-43/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-45/part0"
   ]
  },
  "jp.pontab": {
