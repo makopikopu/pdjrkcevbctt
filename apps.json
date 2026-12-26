@@ -32,15 +32,15 @@
   ]
  },
  "jp.vrbrowser": {
-  "code": 40,
-  "version": "0.40",
-  "note": "サイトの動画を、立体や180度で見られるようにしました。動画を再生してから、メニューの「立体・360°」を押します",
+  "code": 41,
+  "version": "0.41",
+  "note": "サイトの立体から戻ると、画面が小さく左上に寄ったままになるのを直しました",
   "size": 109995390,
-  "sha256": "49da422a1311352ca742f20f9b716be4106590062199e8d91b564ecc4e57d99e",
+  "sha256": "99539287b05a9b42514b1c4607544aa51225bdb2950fcfdab0ae12af67354350",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-40/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-40/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-40/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-41/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-41/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-41/part2"
   ]
  }
 }
