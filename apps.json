@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 48,
-  "version": "1.47",
-  "note": "サイトを開くブラウザを選べるようになりました（「保存の設定」）。「開く」の長押しで、その時だけ変えることもできます。",
-  "size": 219428,
-  "sha256": "4589d973ed3a3017dbf6889c09ca04fc34683e0c1e61386ef4e8a1e628621533",
+  "code": 49,
+  "version": "1.48",
+  "note": "最後のページの見つけ方を直しました。見たくないジャンルを除けます。一時保存を消すボタンと、ほかのブラウザから戻る通知も付きました。",
+  "size": 222928,
+  "sha256": "f4cefdda057902da2f7e379c54951b1f016ed0cbab0a724fb3430e20d7ea9785",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-48/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-49/part0"
   ]
  },
  "jp.pontab": {
