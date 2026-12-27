@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 17,
-  "version": "0.17",
-  "note": "消えた・外したお気に入りを戻せる画面。「★ 全部」に件数",
-  "size": 13054357,
-  "sha256": "e000d5f2dc5ef79c848b345e172d8e39ec3455d52deb7b57270cd25058d7bf16",
+  "code": 18,
+  "version": "0.18",
+  "note": "Brave のブックマークを読み込めるように",
+  "size": 13070741,
+  "sha256": "3e94d05be87b72297dbb06bde0cc4169216a31bd22aa4646343be05bdc251257",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-17/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-18/part0"
   ]
  },
  "jp.player2d": {
