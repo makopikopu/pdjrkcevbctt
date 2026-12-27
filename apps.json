@@ -20,15 +20,15 @@
   ]
  },
  "jp.player2d": {
-  "code": 11,
-  "version": "0.11",
-  "note": "「戻る」で元の一覧の場所へ。更新日時の順（写真と動画を混ぜる）。長い一覧の右にシークバー",
-  "size": 105276335,
-  "sha256": "956d59b73ed65b1d091c67511c4d86b97e8dc39454599ea983477de3b813e8e4",
+  "code": 12,
+  "version": "0.12",
+  "note": "フォルダから戻ると、元いた所へ。まとめた一覧の絵の上に、フォルダ名",
+  "size": 105277295,
+  "sha256": "c098af387a701f8c855033d7f4b90b9e3f5c94740303deff26e74fd7c8d19f1d",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-11/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-11/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-11/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-12/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-12/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-12/part2"
   ]
  },
  "jp.vrbrowser": {
