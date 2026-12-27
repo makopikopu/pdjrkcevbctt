@@ -32,15 +32,15 @@
   ]
  },
  "jp.vrbrowser": {
-  "code": 41,
-  "version": "0.41",
-  "note": "サイトの立体から戻ると、画面が小さく左上に寄ったままになるのを直しました",
-  "size": 109995390,
-  "sha256": "99539287b05a9b42514b1c4607544aa51225bdb2950fcfdab0ae12af67354350",
+  "code": 42,
+  "version": "0.42",
+  "note": "写真から移ったあとの「戻る」で元の一覧の場所へ。更新日時の順（写真と動画を混ぜる）。長い一覧の右にシークバー",
+  "size": 109995448,
+  "sha256": "ca335a4811098b11c14359e38be747d22b47395311a7f8ace90d47b8737bfe16",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-41/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-41/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-41/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-42/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-42/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-42/part2"
   ]
  }
 }
