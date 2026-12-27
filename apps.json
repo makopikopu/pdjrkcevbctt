@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 18,
-  "version": "0.18",
-  "note": "Brave のブックマークを読み込めるように",
+  "code": 19,
+  "version": "0.19",
+  "note": "「⋯」の上を印だけに。右端に設定",
   "size": 13070741,
-  "sha256": "3e94d05be87b72297dbb06bde0cc4169216a31bd22aa4646343be05bdc251257",
+  "sha256": "ed585de2356feb6eafda00d15413d89772c0c3ae5844fcffabfe4438692471f3",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-18/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-19/part0"
   ]
  },
  "jp.player2d": {
