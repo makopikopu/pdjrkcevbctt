@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 16,
-  "version": "0.16",
-  "note": "お気に入り・フォルダ・グループを長押しで並べ替え。「⋯」が、厳選サイトとショートカットの2ページになりました",
-  "size": 13054353,
-  "sha256": "450805cc5ee3e4cf6b7cfae7b3989fde6bf338274ea7a6994510a249b2784445",
+  "code": 17,
+  "version": "0.17",
+  "note": "消えた・外したお気に入りを戻せる画面。「★ 全部」に件数",
+  "size": 13054357,
+  "sha256": "e000d5f2dc5ef79c848b345e172d8e39ec3455d52deb7b57270cd25058d7bf16",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-16/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-17/part0"
   ]
  },
  "jp.player2d": {
