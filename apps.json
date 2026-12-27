@@ -32,15 +32,15 @@
   ]
  },
  "jp.vrbrowser": {
-  "code": 42,
-  "version": "0.42",
-  "note": "写真から移ったあとの「戻る」で元の一覧の場所へ。更新日時の順（写真と動画を混ぜる）。長い一覧の右にシークバー",
+  "code": 43,
+  "version": "0.43",
+  "note": "フォルダから戻ると、元いた所へ。まとめた一覧の絵の上に、フォルダ名",
   "size": 109995448,
-  "sha256": "ca335a4811098b11c14359e38be747d22b47395311a7f8ace90d47b8737bfe16",
+  "sha256": "bfd1b6488904d9513ac96df099a18806a8920489ab8673ffc795ee9bbf695edc",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-42/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-42/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-42/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-43/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-43/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-43/part2"
   ]
  }
 }
