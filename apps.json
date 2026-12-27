@@ -20,15 +20,15 @@
   ]
  },
  "jp.player2d": {
-  "code": 10,
-  "version": "0.10",
-  "note": "「フォルダ」を、スマホ・SDカードから1段ずつ進む形にしました。下の動画・写真をまとめて見たり、見ているものの入ったフォルダへ移ったりできます。テキストも読めます",
-  "size": 105271247,
-  "sha256": "da47ee42d4088930c97480b716323ff8a6ce167c80334157fe4579f67903753b",
+  "code": 11,
+  "version": "0.11",
+  "note": "「戻る」で元の一覧の場所へ。更新日時の順（写真と動画を混ぜる）。長い一覧の右にシークバー",
+  "size": 105276335,
+  "sha256": "956d59b73ed65b1d091c67511c4d86b97e8dc39454599ea983477de3b813e8e4",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-10/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-10/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-10/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-11/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-11/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-11/part2"
   ]
  },
  "jp.vrbrowser": {
