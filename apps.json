@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 21,
-  "version": "0.21",
-  "note": "つながった画像を1枚で保存",
-  "size": 13089505,
-  "sha256": "3e968a7e8a4fdd25ec7ce7d0d7c5ed737299d11147f1448e0669bee896a4c712",
+  "code": 22,
+  "version": "0.22",
+  "note": "特別な出し方の画像も、1枚につなげて保存",
+  "size": 13090125,
+  "sha256": "7240a6678e49c2412c7caa1cc5343d5f8494c78a3e610a1bbd68e1cd0311e50c",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-21/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-22/part0"
   ]
  },
  "jp.player2d": {
