@@ -32,15 +32,15 @@
   ]
  },
  "jp.vrbrowser": {
-  "code": 45,
-  "version": "0.45",
-  "note": "ページを表示する部品が古いと知らせる",
+  "code": 46,
+  "version": "0.46",
+  "note": "長い画像がくっきり。スライドショーでは下へ流れ、文字の所でゆっくり",
   "size": 110011774,
-  "sha256": "032f8f88552ecaaef0097a1b49fd15b3a3ec9576496335a7db40cf951c4f7b42",
+  "sha256": "efdc0ae28e28507f1d2e8be973369da97ddbe7682c2e72ee5a4227dd4d17913a",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-45/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-45/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-45/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-46/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-46/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-46/part2"
   ]
  }
 }
