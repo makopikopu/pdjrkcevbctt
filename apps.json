@@ -20,15 +20,15 @@
   ]
  },
  "jp.player2d": {
-  "code": 14,
-  "version": "0.14",
-  "note": "とても長い画像を、くっきり縦に送って見る",
-  "size": 105284711,
-  "sha256": "1daf12eeef0f753c35e9239ec61d8b3b326e057a17fdd359a1eb04211f8175d8",
+  "code": 15,
+  "version": "0.15",
+  "note": "長い画像のスライドショーが止まらずに流れ、文字の所でゆっくり。声の「遅く」「早く」",
+  "size": 105289059,
+  "sha256": "1dd490ff4d4f5896e74de771d1f29f551c98e0812553908948d39ee90918ac55",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-14/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-14/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-14/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-15/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-15/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-15/part2"
   ]
  },
  "jp.vrbrowser": {
