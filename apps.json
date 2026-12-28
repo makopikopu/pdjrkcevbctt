@@ -20,15 +20,15 @@
   ]
  },
  "jp.player2d": {
-  "code": 18,
-  "version": "0.18",
-  "note": "漫画のタブの「フォルダ」でも、並べ替えが効くように",
-  "size": 105297899,
-  "sha256": "765ed0c044f0f90c013d41e32eb03f6926d97ff42cb109dd454c9ba379a6714e",
+  "code": 19,
+  "version": "0.19",
+  "note": "ポンタブで分かれて保存した長い画像を、自動で1冊に",
+  "size": 105298307,
+  "sha256": "ba57edfc4c1aa521bddc2d934d7e957dc8ab0a6f4fd0ac8fd7403e62ab4aaeb7",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-18/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-18/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-18/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-19/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-19/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-19/part2"
   ]
  },
  "jp.vrbrowser": {
