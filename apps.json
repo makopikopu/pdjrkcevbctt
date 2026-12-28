@@ -20,15 +20,15 @@
   ]
  },
  "jp.player2d": {
-  "code": 15,
-  "version": "0.15",
-  "note": "長い画像のスライドショーが止まらずに流れ、文字の所でゆっくり。声の「遅く」「早く」",
-  "size": 105289059,
-  "sha256": "1dd490ff4d4f5896e74de771d1f29f551c98e0812553908948d39ee90918ac55",
+  "code": 16,
+  "version": "0.16",
+  "note": "漫画のタブに、画像のフォルダも出せる（フォルダを長押し→漫画に入れる）",
+  "size": 105433797,
+  "sha256": "cb0801c82535201a70863fa2ae1db1daf96c6086e690880a7d3f998aee8e8530",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-15/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-15/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-15/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-16/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-16/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-16/part2"
   ]
  },
  "jp.vrbrowser": {
