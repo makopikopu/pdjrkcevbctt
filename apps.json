@@ -20,15 +20,15 @@
   ]
  },
  "jp.player2d": {
-  "code": 13,
-  "version": "0.13",
-  "note": "フォルダ順の並べ替え。写真から移った先は古い順。戻ると、最後に見ていたものの所へ",
-  "size": 105278271,
-  "sha256": "d6956dc73f5504fdcd425f755d1cb713cb11ebba32f1dc0e191847337c265e3b",
+  "code": 14,
+  "version": "0.14",
+  "note": "とても長い画像を、くっきり縦に送って見る",
+  "size": 105284711,
+  "sha256": "1daf12eeef0f753c35e9239ec61d8b3b326e057a17fdd359a1eb04211f8175d8",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-13/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-13/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-13/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-14/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-14/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-14/part2"
   ]
  },
  "jp.vrbrowser": {
