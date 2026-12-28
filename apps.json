@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 19,
-  "version": "0.19",
-  "note": "「⋯」の上を印だけに。右端に設定",
+  "code": 20,
+  "version": "0.20",
+  "note": "ページを表示する部品が古いと知らせる",
   "size": 13070741,
-  "sha256": "ed585de2356feb6eafda00d15413d89772c0c3ae5844fcffabfe4438692471f3",
+  "sha256": "a042d64dcdd96e1c8d198829359e0961517bfc1c097c449e8f6e810cbc8ad8a3",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-19/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-20/part0"
   ]
  },
  "jp.player2d": {
