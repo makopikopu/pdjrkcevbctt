@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 23,
-  "version": "0.23",
-  "note": "つなげた画像の名前を、保存の前に直せる",
+  "code": 24,
+  "version": "0.24",
+  "note": "長すぎて分かれる画像を、題名のフォルダにまとめて保存",
   "size": 13090125,
-  "sha256": "64bbb3fafeab4830f4f60327b19f25a4f841f66b8483d7bac36352a5b0bb78ea",
+  "sha256": "4aba752006cfc43bd6efb7271ef70f6c7a5f95453554e96edc30298c3c2b1eb8",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-23/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-24/part0"
   ]
  },
  "jp.player2d": {
