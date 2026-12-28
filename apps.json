@@ -20,15 +20,15 @@
   ]
  },
  "jp.player2d": {
-  "code": 16,
-  "version": "0.16",
-  "note": "漫画のタブに、画像のフォルダも出せる（フォルダを長押し→漫画に入れる）",
-  "size": 105433797,
-  "sha256": "cb0801c82535201a70863fa2ae1db1daf96c6086e690880a7d3f998aee8e8530",
+  "code": 17,
+  "version": "0.17",
+  "note": "開いたとき、前回の一覧をすぐ出す。サムネと表紙も残しておく",
+  "size": 105297431,
+  "sha256": "20d3d851606a18540e699d4b5bfe9fd438efcdc3ce527feb3b0a89294d3f2971",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-16/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-16/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-16/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-17/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-17/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-17/part2"
   ]
  },
  "jp.vrbrowser": {
