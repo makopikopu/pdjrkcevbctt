@@ -32,15 +32,15 @@
   ]
  },
  "jp.vrbrowser": {
-  "code": 44,
-  "version": "0.44",
-  "note": "フォルダ順の並べ替え。写真から移った先は古い順。戻ると、最後に見ていたものの所へ",
-  "size": 109995390,
-  "sha256": "3363d47061e181598eb352e551a048845f1029989bd253918cd1356422bfe86a",
+  "code": 45,
+  "version": "0.45",
+  "note": "ページを表示する部品が古いと知らせる",
+  "size": 110011774,
+  "sha256": "032f8f88552ecaaef0097a1b49fd15b3a3ec9576496335a7db40cf951c4f7b42",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-44/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-44/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-44/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-45/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-45/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-45/part2"
   ]
  }
 }
