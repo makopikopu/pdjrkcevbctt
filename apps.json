@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 55,
-  "version": "1.54",
-  "note": "アップローダーの公開の一覧から、画像と動画を集められます（「サイト解析」）。禁止ワードを一覧で見て、足す・直す・消すができます。",
-  "size": 230988,
-  "sha256": "5b14a576c81d2f421cca875869e83ba01b642cc07813cf39f1baa8ab5b87cf49",
+  "code": 56,
+  "version": "1.55",
+  "note": "アップローダーを登録して、まとめてキーワードで探せるようになりました（上の「アップローダー」）。",
+  "size": 233120,
+  "sha256": "51ebdf6b481676103d458cc84463c25e243ba3b58b78b5b39ca1d13f297a372a",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-55/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-56/part0"
   ]
  },
  "jp.pontab": {
