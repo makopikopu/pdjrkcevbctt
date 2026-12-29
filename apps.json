@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 51,
-  "version": "1.50",
-  "note": "投稿番号を、投稿者の名前と間違えないようにしました。名前を選び間違えても、元に戻せます。",
-  "size": 224180,
-  "sha256": "f8878179ce6264e43d5bb9ee7814b859576b3552bc7e9e8f3a6f448b02cedaa6",
+  "code": 55,
+  "version": "1.54",
+  "note": "アップローダーの公開の一覧から、画像と動画を集められます（「サイト解析」）。禁止ワードを一覧で見て、足す・直す・消すができます。",
+  "size": 230988,
+  "sha256": "5b14a576c81d2f421cca875869e83ba01b642cc07813cf39f1baa8ab5b87cf49",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-51/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-55/part0"
   ]
  },
  "jp.pontab": {
