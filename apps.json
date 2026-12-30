@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 25,
-  "version": "0.25",
-  "note": "長い画像を、途中で終わらずに最後まで集める",
+  "code": 26,
+  "version": "0.26",
+  "note": "「← imgdl」で戻るとき、見ているページのURLを渡します（imgdl 1.60 から）。",
   "size": 13091857,
-  "sha256": "528e4e8033b892ab92887464cb6ff25202a4fe61893f0df56b8f56fc2eaf1e66",
+  "sha256": "d1ffade3651dcda6cb12457cc6cb0fee5a29c4ea3559dce05ae958fd6a98df31",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-25/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-26/part0"
   ]
  },
  "jp.player2d": {
