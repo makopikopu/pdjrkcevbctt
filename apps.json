@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 64,
-  "version": "1.63",
-  "note": "カテゴリーが投稿ごとに付くようになりました。保存した分に目印を残します。新しい分を上に出すか下に出すかも選べます。",
-  "size": 231164,
-  "sha256": "5a0befdb03c4f86688e1a32eaacb14073865a7b610826c61cb2bdff893d431f6",
+  "code": 65,
+  "version": "1.64",
+  "note": "前に保存した分にも、ダウンロードし直さずにカテゴリーの目印を付けられます（保存の設定）。",
+  "size": 235480,
+  "sha256": "84bcee002241125bc67607337e4546eb00c7791a198e91d008d0084059f200d8",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-64/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-65/part0"
   ]
  },
  "jp.pontab": {
