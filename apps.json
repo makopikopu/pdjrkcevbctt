@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 65,
-  "version": "1.64",
-  "note": "前に保存した分にも、ダウンロードし直さずにカテゴリーの目印を付けられます（保存の設定）。",
-  "size": 235480,
-  "sha256": "84bcee002241125bc67607337e4546eb00c7791a198e91d008d0084059f200d8",
+  "code": 67,
+  "version": "1.66",
+  "note": "前に保存した分のタグ付けが、速く・多く付くようになりました。1人の投稿者の投稿を全部集める、カテゴリーの禁止も足しました。",
+  "size": 239628,
+  "sha256": "a1847496b20750409271eb59f59a09f275097c200012c32a9478fbd6b95c10b7",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-65/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-67/part0"
   ]
  },
  "jp.pontab": {
