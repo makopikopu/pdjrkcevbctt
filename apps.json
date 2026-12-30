@@ -20,15 +20,15 @@
   ]
  },
  "jp.player2d": {
-  "code": 20,
-  "version": "0.20",
-  "note": "分かれて保存した長い画像を、縦に1本につないで見せる",
-  "size": 105302379,
-  "sha256": "9e041686d18d68d8a2c87da186e9ad048211a08809fdfd21bd19037c90764c69",
+  "code": 21,
+  "version": "0.21",
+  "note": "「カテゴリー」のタブを足しました。imgdl で保存したものを、カテゴリーごとに見られます（最初に、imgdl の保存先のフォルダを選んでください）。",
+  "size": 105306095,
+  "sha256": "27cc8e8950ff29fcc98a8c7d3af8a24e411cbf4f6b4e5c58daea187e99b87ad9",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-20/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-20/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-20/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-21/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-21/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-21/part2"
   ]
  },
  "jp.vrbrowser": {
