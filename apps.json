@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 51,
-  "version": "1.50",
-  "note": "投稿番号を、投稿者の名前と間違えないようにしました。名前を選び間違えても、元に戻せます。",
-  "size": 224180,
-  "sha256": "f8878179ce6264e43d5bb9ee7814b859576b3552bc7e9e8f3a6f448b02cedaa6",
+  "code": 60,
+  "version": "1.59",
+  "note": "掘り下げ履歴と「続きを掘る」、下の画面を下げるボタン、女性の年齢で外す絞り込みを足しました。",
+  "size": 227952,
+  "sha256": "4a282142c6782f3df3e76c8a921fe050d04ce15198f576deba6dee980af472ba",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-51/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-60/part0"
   ]
  },
  "jp.pontab": {
