@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 61,
-  "version": "1.60",
-  "note": "ポンタブなどから戻ると、見ていたページのURLが上の窓に入ります。",
-  "size": 228748,
-  "sha256": "89018ad023864b0fc7c5574ecdc200bbba4faa3f238e2aaee3a58972e5bcf0eb",
+  "code": 64,
+  "version": "1.63",
+  "note": "カテゴリーが投稿ごとに付くようになりました。保存した分に目印を残します。新しい分を上に出すか下に出すかも選べます。",
+  "size": 231164,
+  "sha256": "5a0befdb03c4f86688e1a32eaacb14073865a7b610826c61cb2bdff893d431f6",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-61/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-64/part0"
   ]
  },
  "jp.pontab": {
