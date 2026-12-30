@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 67,
-  "version": "1.66",
-  "note": "前に保存した分のタグ付けが、速く・多く付くようになりました。1人の投稿者の投稿を全部集める、カテゴリーの禁止も足しました。",
-  "size": 239628,
-  "sha256": "a1847496b20750409271eb59f59a09f275097c200012c32a9478fbd6b95c10b7",
+  "code": 68,
+  "version": "1.67",
+  "note": "投稿者の投稿を全部集めるとき、姉妹サイトの分も一緒に集められます。前に保存した分のタグ付けも、画像サイトで付きやすくなりました。",
+  "size": 240816,
+  "sha256": "5341e0dbaa0469fbccee2df41dae7a1106961019b1b32f9cb566f347e789b0f2",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-67/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-68/part0"
   ]
  },
  "jp.pontab": {
