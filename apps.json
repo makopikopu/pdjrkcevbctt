@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 71,
-  "version": "1.70",
-  "note": "投稿者の投稿を全部集めるとき、保存済みの投稿も飛ばさず、サイトごとの件数が出ます。残り時間も出ます。投稿者を1人だけに絞りやすくしました。",
-  "size": 242132,
-  "sha256": "dbc2a9a265e10a3d54c9f5519f2fb2b7fe8186796c51b4c83369f2754f70c60d",
+  "code": 72,
+  "version": "1.71",
+  "note": "保存先のファイルを見て、「保存済み」の印を付け直せるようになりました（絞り込みの「その他」）。",
+  "size": 243436,
+  "sha256": "3b347741d5a24235a0164b8fc3c5e20857207bc2d38912ee5127ccfe9221d0bb",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-71/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-72/part0"
   ]
  },
  "jp.pontab": {
