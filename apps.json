@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 69,
-  "version": "1.68",
-  "note": "投稿者の投稿を全部集めるとき、投稿が少ない人だと抜けていたのを直しました。",
-  "size": 241288,
-  "sha256": "843fc995c88b53d6895f15fc27b32f4f6d153b125714997209768d884249ccf8",
+  "code": 71,
+  "version": "1.70",
+  "note": "投稿者の投稿を全部集めるとき、保存済みの投稿も飛ばさず、サイトごとの件数が出ます。残り時間も出ます。投稿者を1人だけに絞りやすくしました。",
+  "size": 242132,
+  "sha256": "dbc2a9a265e10a3d54c9f5519f2fb2b7fe8186796c51b4c83369f2754f70c60d",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-69/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-71/part0"
   ]
  },
  "jp.pontab": {
