@@ -20,15 +20,15 @@
   ]
  },
  "jp.player2d": {
-  "code": 22,
-  "version": "0.22",
-  "note": "「カテゴリー」のタブで、投稿者ごとにも見られます。画像と動画のサイトが別でも、同じ名前なら1つにまとまります。",
-  "size": 105306943,
-  "sha256": "3c74358e72b6818f5c61d61df09dab5c3b0a789bf62bdb0485e2643a74daf1f0",
+  "code": 23,
+  "version": "0.23",
+  "note": "名前で探す欄。投稿者・カテゴリー・フォルダ・ファイルをキーワードで絞れます",
+  "size": 105311211,
+  "sha256": "821de27c0d8c765f1ee0bca553ea14c812286215606f908e58fb7f1118b7842f",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-22/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-22/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-22/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-23/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-23/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-23/part2"
   ]
  },
  "jp.vrbrowser": {
