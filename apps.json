@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 68,
-  "version": "1.67",
-  "note": "投稿者の投稿を全部集めるとき、姉妹サイトの分も一緒に集められます。前に保存した分のタグ付けも、画像サイトで付きやすくなりました。",
-  "size": 240816,
-  "sha256": "5341e0dbaa0469fbccee2df41dae7a1106961019b1b32f9cb566f347e789b0f2",
+  "code": 69,
+  "version": "1.68",
+  "note": "投稿者の投稿を全部集めるとき、投稿が少ない人だと抜けていたのを直しました。",
+  "size": 241288,
+  "sha256": "843fc995c88b53d6895f15fc27b32f4f6d153b125714997209768d884249ccf8",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-68/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-69/part0"
   ]
  },
  "jp.pontab": {
