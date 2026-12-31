@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 28,
-  "version": "0.28",
-  "note": "ホームの「よく見る所」を、横にスライドできる履歴に",
-  "size": 13092333,
-  "sha256": "850e31ab49d94349c52c2a320cc0a64100dcfb584bd3bee4ade49a99abc5faa6",
+  "code": 29,
+  "version": "0.29",
+  "note": "履歴に日付の区切り。1週間より前は「それ以前」で",
+  "size": 13092929,
+  "sha256": "52b131b1b96ed7836f2c574ba54429a0a1cf9d07c498a5db5fb4e7a305876174",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-28/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-29/part0"
   ]
  },
  "jp.player2d": {
