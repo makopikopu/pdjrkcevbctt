@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 27,
-  "version": "0.27",
-  "note": "「← imgdl」を、どのタブでもアドレスバーの右端に出す",
-  "size": 13091857,
-  "sha256": "02d1f072efbce4d8f5389987c2d5f4ba9f749e669b13188d9db0949e3d6e40d8",
+  "code": 28,
+  "version": "0.28",
+  "note": "ホームの「よく見る所」を、横にスライドできる履歴に",
+  "size": 13092333,
+  "sha256": "850e31ab49d94349c52c2a320cc0a64100dcfb584bd3bee4ade49a99abc5faa6",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-27/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-28/part0"
   ]
  },
  "jp.player2d": {
