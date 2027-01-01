@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 72,
-  "version": "1.71",
-  "note": "保存先のファイルを見て、「保存済み」の印を付け直せるようになりました（絞り込みの「その他」）。",
-  "size": 243436,
-  "sha256": "3b347741d5a24235a0164b8fc3c5e20857207bc2d38912ee5127ccfe9221d0bb",
+  "code": 73,
+  "version": "1.72",
+  "note": "古い掲示板で、スレッドの題名をファイル名に入れて、まとめやすくしました。",
+  "size": 244412,
+  "sha256": "f5e6d43cf23d0bba6a0df0c9b507ac7507593ecbb2dd618687163e966ae50362",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-72/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-73/part0"
   ]
  },
  "jp.pontab": {
