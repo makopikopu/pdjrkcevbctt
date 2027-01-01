@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 32,
-  "version": "0.32",
-  "note": "縦の動画などで、プレイヤーの枠が画面より長くならないように、高さを画面に収める",
-  "size": 13111352,
-  "sha256": "7ac086eb8fbf2651c1f4df5b88c7d8cfa406c89d78f6db4dbb2ab90fcd9dd7a2",
+  "code": 33,
+  "version": "0.33",
+  "note": "動画に名前が付かないサイトで、ページの上の道すじなどからも題名を探す",
+  "size": 13112140,
+  "sha256": "9650c82f74dc0ece22e4857c7d9cbc7411c9377fcd1cd29d53953efe8f812b41",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-32/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-33/part0"
   ]
  },
  "jp.player2d": {
