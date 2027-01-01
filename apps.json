@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 31,
-  "version": "0.31",
-  "note": "「保存」のボタンを、触ったまま動かせる。下のタブの所やアドレスバーにも置ける",
-  "size": 13109317,
-  "sha256": "4f9fa07bab200ec8d621850d75bb0e31889e24d52b7a23c04ba4c1ec68edea23",
+  "code": 32,
+  "version": "0.32",
+  "note": "縦の動画などで、プレイヤーの枠が画面より長くならないように、高さを画面に収める",
+  "size": 13111352,
+  "sha256": "7ac086eb8fbf2651c1f4df5b88c7d8cfa406c89d78f6db4dbb2ab90fcd9dd7a2",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-31/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-32/part0"
   ]
  },
  "jp.player2d": {
