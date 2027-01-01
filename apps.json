@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 33,
-  "version": "0.33",
-  "note": "動画に名前が付かないサイトで、ページの上の道すじなどからも題名を探す",
+  "code": 34,
+  "version": "0.34",
+  "note": "アドレスの長押しで、お気に入りに追加",
   "size": 13112140,
-  "sha256": "9650c82f74dc0ece22e4857c7d9cbc7411c9377fcd1cd29d53953efe8f812b41",
+  "sha256": "b5d5d20c3bc089ace530c21c4cf9b7bfd27b3e2e65c75f7885922320716c9256",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-33/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-34/part0"
   ]
  },
  "jp.player2d": {
