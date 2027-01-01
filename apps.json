@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 30,
-  "version": "0.30",
-  "note": "アドレスバーの右に、広告よけの小さい盾を戻しました",
-  "size": 13092933,
-  "sha256": "bdb071a221661d079085255ae970fedbc14ba806effe4124b87f0c3f5c3b63ea",
+  "code": 31,
+  "version": "0.31",
+  "note": "「保存」のボタンを、触ったまま動かせる。下のタブの所やアドレスバーにも置ける",
+  "size": 13109317,
+  "sha256": "4f9fa07bab200ec8d621850d75bb0e31889e24d52b7a23c04ba4c1ec68edea23",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-30/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-31/part0"
   ]
  },
  "jp.player2d": {
