@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 73,
-  "version": "1.72",
-  "note": "古い掲示板で、スレッドの題名をファイル名に入れて、まとめやすくしました。",
-  "size": 244412,
-  "sha256": "f5e6d43cf23d0bba6a0df0c9b507ac7507593ecbb2dd618687163e966ae50362",
+  "code": 74,
+  "version": "1.73",
+  "note": "「サイト分解」ボタンを追加。サイトの中のカテゴリーや掲示板を一覧にして、掘る場所を選べます",
+  "size": 250044,
+  "sha256": "6ad428d591ebe76ef7443461d2dc22707aa26738ccaf8cca19e0d688da2418aa",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-73/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-74/part0"
   ]
  },
  "jp.pontab": {
