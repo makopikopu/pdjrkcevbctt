@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 38,
-  "version": "0.38",
-  "note": "アドレスの長押しは、「お気に入りに入れる」「アドレスをコピー」から選ぶ形に",
-  "size": 36129312,
-  "sha256": "a09aa624019f2a502d6bddf7e4b393c55df838242580940da8db1f0a1a4538ba",
+  "code": 39,
+  "version": "0.39",
+  "note": "下のタブを半透明に。下のボタンの列を無くし、戻る・進む・ショートカット・設定は ＋ の画面へ。タブは、行き先を選んだときに増える",
+  "size": 36129604,
+  "sha256": "a02904b202cdde87e8680b7c4275cc6fbafc081c88bc9bc4e6d6132cd012fbb3",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-38/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-39/part0"
   ]
  },
  "jp.player2d": {
