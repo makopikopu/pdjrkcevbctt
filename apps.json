@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 40,
-  "version": "0.40",
-  "note": "ホームの上の列に、好きな機能やサイトの印を並べられる（戻る・進むも変えられる）。歯車は検索の右端に",
-  "size": 36129800,
-  "sha256": "1bd728becb472ac58bdadc48bfab1b170530e3cc64a60c245a8d16aef847aeef",
+  "code": 41,
+  "version": "0.41",
+  "note": "ホームのお気に入りを、長押しで動かして並べ替え。フォルダに重ねて放すと、その中へ",
+  "size": 36131040,
+  "sha256": "8dbe4277f0d157ff0574a616842dc22ad0eea834a165a4371665f4d922004c30",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-40/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-41/part0"
   ]
  },
  "jp.player2d": {
