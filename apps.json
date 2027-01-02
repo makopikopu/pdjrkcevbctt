@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 75,
-  "version": "1.74",
-  "note": "掘ったあとに「サイト分解に戻る」ボタン。開いていた部屋や絞り込みのまま戻り、掘った所に印が付きます",
-  "size": 250888,
-  "sha256": "1bbea47d3b052ff782884d872e0f0d2e912928946533587d55d6d8eb90305bfd",
+  "code": 76,
+  "version": "1.75",
+  "note": "拡大した画像を横フリックで前後に送れます。画像を押すと全画面表示",
+  "size": 254032,
+  "sha256": "115def1bfdb6844446521af4bee855c9e7aa6eb1c85ecbd2b34f1c3512e7a8fb",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-75/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-76/part0"
   ]
  },
  "jp.pontab": {
