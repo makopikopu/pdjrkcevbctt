@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 76,
-  "version": "1.75",
-  "note": "拡大した画像を横フリックで前後に送れます。画像を押すと全画面表示",
-  "size": 254032,
-  "sha256": "115def1bfdb6844446521af4bee855c9e7aa6eb1c85ecbd2b34f1c3512e7a8fb",
+  "code": 78,
+  "version": "1.77",
+  "note": "Blueskyにログインして集められます。投稿者の長押しでNG。長い一覧は畳みます",
+  "size": 262516,
+  "sha256": "d0026997d01d7c8cdf9fb8e717b9d3f01c4f5f6534913cd9ad54b92f6df31c43",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-76/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-78/part0"
   ]
  },
  "jp.pontab": {
