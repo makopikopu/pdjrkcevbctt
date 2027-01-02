@@ -20,15 +20,15 @@
   ]
  },
  "jp.player2d": {
-  "code": 24,
-  "version": "0.24",
-  "note": "長押しのままなぞってまとめて選べる。送る・お気に入り・別のフォルダへ移す・情報を追加",
-  "size": 105500902,
-  "sha256": "912f97dfb936369dc160936852b6e2bdbf813f47d8648ad5f47d58e1d3302dcf",
+  "code": 25,
+  "version": "0.25",
+  "note": "フォルダの画像の枚数が、本当より少なく出ることがあったのを直した",
+  "size": 105327363,
+  "sha256": "eb363cf36c9f7b2cf722608bd0769069b83f3a9b1648a7ffceb6309d72d012da",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-24/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-24/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-24/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-25/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-25/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.player2d-25/part2"
   ]
  },
  "jp.vrbrowser": {
