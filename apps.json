@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 36,
-  "version": "0.36",
-  "note": "保存する名前を、Google 翻訳で自動で日本語に（設定で、2回押す方法・訳さないにも変えられる）",
-  "size": 36129308,
-  "sha256": "734f0887fe9a8452c26f31c76d15240b625297c86000af634e7d7ae2edbea090",
+  "code": 37,
+  "version": "0.37",
+  "note": "タブを真ん中に集めて、幅を2割短く。アドレスの長押しに「アドレスをコピー」",
+  "size": 36129312,
+  "sha256": "b6b6a4deccd3e07f4bebf05532f7679f5984467472c07d4750596a74932bade1",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-36/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-37/part0"
   ]
  },
  "jp.player2d": {
