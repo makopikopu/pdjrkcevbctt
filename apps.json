@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 37,
-  "version": "0.37",
-  "note": "タブを真ん中に集めて、幅を2割短く。アドレスの長押しに「アドレスをコピー」",
+  "code": 38,
+  "version": "0.38",
+  "note": "アドレスの長押しは、「お気に入りに入れる」「アドレスをコピー」から選ぶ形に",
   "size": 36129312,
-  "sha256": "b6b6a4deccd3e07f4bebf05532f7679f5984467472c07d4750596a74932bade1",
+  "sha256": "a09aa624019f2a502d6bddf7e4b393c55df838242580940da8db1f0a1a4538ba",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-37/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-38/part0"
   ]
  },
  "jp.player2d": {
