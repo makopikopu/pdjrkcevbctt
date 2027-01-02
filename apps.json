@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 39,
-  "version": "0.39",
-  "note": "下のタブを半透明に。下のボタンの列を無くし、戻る・進む・ショートカット・設定は ＋ の画面へ。タブは、行き先を選んだときに増える",
-  "size": 36129604,
-  "sha256": "a02904b202cdde87e8680b7c4275cc6fbafc081c88bc9bc4e6d6132cd012fbb3",
+  "code": 40,
+  "version": "0.40",
+  "note": "ホームの上の列に、好きな機能やサイトの印を並べられる（戻る・進むも変えられる）。歯車は検索の右端に",
+  "size": 36129800,
+  "sha256": "1bd728becb472ac58bdadc48bfab1b170530e3cc64a60c245a8d16aef847aeef",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-39/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-40/part0"
   ]
  },
  "jp.player2d": {
