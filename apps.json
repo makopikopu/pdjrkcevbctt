@@ -10,13 +10,13 @@
   ]
  },
  "jp.pontab": {
-  "code": 35,
-  "version": "0.35",
-  "note": "翻訳：外国語のページで「訳」を押すと日本語に。いつも訳す・長押しで元の文・保存する名前も日本語・外国語で探す",
-  "size": 36112928,
-  "sha256": "5b15c1138a9499e2b2976bedc634c3738d2ed3cbc994c3012de018d0f0a4d682",
+  "code": 36,
+  "version": "0.36",
+  "note": "保存する名前を、Google 翻訳で自動で日本語に（設定で、2回押す方法・訳さないにも変えられる）",
+  "size": 36129308,
+  "sha256": "734f0887fe9a8452c26f31c76d15240b625297c86000af634e7d7ae2edbea090",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-35/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.pontab-36/part0"
   ]
  },
  "jp.player2d": {
