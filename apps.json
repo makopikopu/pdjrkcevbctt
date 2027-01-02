@@ -32,15 +32,15 @@
   ]
  },
  "jp.vrbrowser": {
-  "code": 47,
-  "version": "0.47",
-  "note": "写真・動画の一覧で「名前で探す」。フォルダもファイルもキーワードで絞れます",
+  "code": 48,
+  "version": "0.48",
+  "note": "フォルダの画像の枚数が、本当より少なく出ることがあったのを直した",
   "size": 110028158,
-  "sha256": "e40e5feef8b31708321b45fe60b912d8bb90b585d6fffbf6527c3143c507bb22",
+  "sha256": "fcfe65e0e75218581ea2233c9dbff1615d6475f32016d2659362f698bab615b9",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-47/part0",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-47/part1",
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-47/part2"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-48/part0",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-48/part1",
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/jp.vrbrowser-48/part2"
   ]
  }
 }
