@@ -1,12 +1,12 @@
 {
  "com.imgdl.app": {
-  "code": 78,
-  "version": "1.77",
-  "note": "Blueskyにログインして集められます。投稿者の長押しでNG。長い一覧は畳みます",
-  "size": 262516,
-  "sha256": "d0026997d01d7c8cdf9fb8e717b9d3f01c4f5f6534913cd9ad54b92f6df31c43",
+  "code": 79,
+  "version": "1.78",
+  "note": "「投稿を全部集める」がBlueskyでも使えます。お知らせを拡大画面の中にも出します",
+  "size": 262912,
+  "sha256": "56e438568595333e3351d1437a13ba967e998711933ba3266a9cc0206230eb2c",
   "urls": [
-   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-78/part0"
+   "https://raw.githubusercontent.com/makopikopu/pdjrkcevbctt/com.imgdl.app-79/part0"
   ]
  },
  "jp.pontab": {
